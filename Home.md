@@ -13,6 +13,10 @@
 * [ST SPV1050 Energy Harvester & Battery Charger](https://download.mikroe.com/documents/datasheets/spv1050_datasheet.pdf)
 * [ST LPS33HW MEMS Pressure Sensor](https://download.mikroe.com/documents/datasheets/LPS33HW.pdf)
 
+## SW Libraries
+* [TMP117 Driver](https://github.com/rkiyak/TMP117)
+* [LPS33HW Driver](https://github.com/STMicroelectronics/lps33hw)
+
 ## NUCLEO-WL55JC Pinouts
 ![](https://os.mbed.com/media/uploads/jeanmarcr/nucleo_wl55jc_arduino_left_2021_2_1.png)
 ![](https://os.mbed.com/media/uploads/jeanmarcr/nucleo_wl55jc_arduino_right_2021_2_1.png)
